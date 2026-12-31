@@ -1,4 +1,4 @@
-# Sandevistan – Host-Side Sandbox Abuse Detection and Telemetry Analysis System
+# Sandevistan – Windows Sandbox Threat Detection & Monitoring Tool
 
 
 `Sandevistan` is a prototype PowerShell CLI tool, with two different parts split between `wsb-hunter.ps1` and `sandevistan.ps1` :
